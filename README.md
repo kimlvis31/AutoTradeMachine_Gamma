@@ -14,7 +14,7 @@ So I decided the best way was to make each **manager** into its own **process**,
 
 Overall, this version is not *Efficient*, but was sufficient to provide an assurance of the system's architectural design.  
 
-***Login Password is 'GammaBoi0723' (Case-Sensitive)***  
+*Login Password is 'GammaBoi0723' (Case-Sensitive)*
 
 ---
 
