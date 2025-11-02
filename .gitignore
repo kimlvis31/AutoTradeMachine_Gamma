@@ -1,5 +1,6 @@
 *
 !*/
 !*.py
+!testImage.png
 !README.md
 !.gitignore
